@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gohan.isekai-kuji.com/sitemap.xml
